@@ -24,7 +24,9 @@ Lifespan and body mass - Across all 517 species, the median maximum lifespan was
 | Mammalia (vs Aves)            | -0.211                | 0.0035 | <0.001 | 0.62                  |
 | Wild(vs Aves)                 | 0.084                 | 0.037  | o.o24  | 1.21                  |
 | Unknown origin (vs Captivity) | 0.080                 | 0.059  | o.173  | NA                    |
+
 Class differences - At the same body mass, mammals had about 0.62 times the maximum lifespan of birds, so birds lived about 1.6 times longer.
+
 
 Wild and Captive Specimens - Wild Specimens had slightly longer recorded maximum lifespans than captive specimens, about 1.2 times. This effect is small and borderline (p = 0.024). Unknown origin did not differ significantly from captivity (p = 0.17).
 
